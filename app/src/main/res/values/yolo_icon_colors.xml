@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="yolo_icon_launcher">#6A47E0</color>
+    <color name="yolo_icon_launcher_light">#FFFFFF</color>
+    <color name="yolo_icon_legacy">#2F6FE0</color>
+    <color name="yolo_icon_fire">#D8443C</color>
+    <color name="yolo_icon_torch">#E8871E</color>
+    <color name="yolo_icon_shaped">#2E9B5B</color>
+    <color name="yolo_icon_flame">#D6478F</color>
+    <color name="yolo_icon_bird">#0C0A12</color>
+</resources>

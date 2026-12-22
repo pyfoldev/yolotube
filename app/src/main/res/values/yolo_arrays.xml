@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="yoloCorners">
+        <item>@string/yolo_corners_sharp</item>
+        <item>@string/yolo_corners_soft</item>
+        <item>@string/yolo_corners_round</item>
+        <item>@string/yolo_corners_max</item>
+    </string-array>
+    <string-array name="yoloCornersValues" translatable="false">
+        <item>sharp</item>
+        <item>soft</item>
+        <item>round</item>
+        <item>max</item>
+    </string-array>
+    <string-array name="yoloDensity">
+        <item>@string/yolo_density_compact</item>
+        <item>@string/yolo_density_normal</item>
+        <item>@string/yolo_density_roomy</item>
+    </string-array>
+    <string-array name="yoloDensityValues" translatable="false">
+        <item>compact</item>
+        <item>normal</item>
+        <item>roomy</item>
+    </string-array>
+    <string-array name="yoloProxy">
+        <item>@string/yolo_off</item>
+        <item>@string/yolo_proxy_tor</item>
+        <item>SOCKS5</item>
+        <item>HTTP</item>
+    </string-array>
+    <string-array name="yoloProxyValues" translatable="false">
+        <item>off</item>
+        <item>tor</item>
+        <item>socks</item>
+        <item>http</item>
+    </string-array>
+    <string-array name="yoloDoh">
+        <item>@string/yolo_off</item>
+        <item>Cloudflare</item>
+        <item>Quad9</item>
+        <item>Mullvad</item>
+        <item>AdGuard</item>
+    </string-array>
+    <string-array name="yoloDohValues" translatable="false">
+        <item>off</item>
+        <item>cloudflare</item>
+        <item>quad9</item>
+        <item>mullvad</item>
+        <item>adguard</item>
+    </string-array>
+</resources>

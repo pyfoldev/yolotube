@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <PreferenceCategory app:title="@string/yolo_filters">
+
+        <SwitchPreferenceCompat
+            android:icon="@drawable/ic_block"
+            app:defaultValue="false"
+            app:key="yolo_hide_shorts"
+            app:summary="@string/yolo_hide_shorts_summary"
+            app:title="@string/yolo_hide_shorts" />
+
+        <EditTextPreference
+            android:icon="@drawable/ic_text"
+            app:key="yolo_keywords"
+            app:title="@string/yolo_keywords" />
+
+        <Preference
+            android:icon="@drawable/ic_person"
+            app:key="yolo_blocked_channels"
+            app:title="@string/yolo_blocked_channels" />
+
+    </PreferenceCategory>
+
+    <PreferenceCategory app:title="@string/yolo_playback">
+
+        <SwitchPreferenceCompat
+            android:icon="@drawable/ic_speed"
+            app:defaultValue="true"
+            app:key="yolo_channel_speed_enabled"
+            app:summary="@string/yolo_channel_speed_summary"
+            app:title="@string/yolo_channel_speed" />
+
+        <Preference
+            android:icon="@drawable/ic_reset"
+            app:key="yolo_channel_speeds_reset"
+            app:title="@string/yolo_channel_speed_reset" />
+
+    </PreferenceCategory>
+
+</PreferenceScreen>

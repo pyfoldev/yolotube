@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="yolo_primary">#6A47B8</color>
+    <color name="yolo_onPrimary">#FFFFFF</color>
+    <color name="yolo_primaryContainer">#E9DDFF</color>
+    <color name="yolo_onPrimaryContainer">#4F378A</color>
+    <color name="yolo_secondary">#625B71</color>
+    <color name="yolo_onSecondary">#FFFFFF</color>
+    <color name="yolo_secondaryContainer">#E3D8F7</color>
+    <color name="yolo_onSecondaryContainer">#3A3150</color>
+    <color name="yolo_tertiary">#7D5260</color>
+    <color name="yolo_onTertiary">#FFFFFF</color>
+    <color name="yolo_tertiaryContainer">#FFD8E4</color>
+    <color name="yolo_onTertiaryContainer">#633B48</color>
+    <color name="yolo_background">#F6F2FA</color>
+    <color name="yolo_onBackground">#1D1B20</color>
+    <color name="yolo_surface">#F6F2FA</color>
+    <color name="yolo_onSurface">#1D1B20</color>
+    <color name="yolo_onSurfaceVariant">#49454F</color>
+    <color name="yolo_surfaceVariant">#E7E0EC</color>
+    <color name="yolo_outline">#7A757F</color>
+    <color name="yolo_outlineVariant">#CAC4D0</color>
+    <color name="yolo_inv">#322F35</color>
+    <color name="yolo_onInv">#F5EFF7</color>
+    <color name="yolo_primaryInverse">#CFBDFE</color>
+    <color name="yolo_low">#FBF8FF</color>
+    <color name="yolo_lowest">#FFFFFF</color>
+    <color name="yolo_cont">#FFFFFF</color>
+    <color name="yolo_high">#EBE5F2</color>
+    <color name="yolo_highest">#E4DEEB</color>
+    <color name="yolo_bright">#FEF7FF</color>
+    <color name="yolo_dim">#DED8E1</color>
+</resources>

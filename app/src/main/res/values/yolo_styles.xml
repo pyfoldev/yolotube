@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="Yolo.Corners" parent="" />
+    <style name="Yolo.Corners.Sharp">
+        <item name="yoloCardRadius">12dp</item>
+        <item name="yoloThumbRadius">6dp</item>
+    </style>
+    <style name="Yolo.Corners.Soft">
+        <item name="yoloCardRadius">20dp</item>
+        <item name="yoloThumbRadius">14dp</item>
+    </style>
+    <style name="Yolo.Corners.Round">
+        <item name="yoloCardRadius">28dp</item>
+        <item name="yoloThumbRadius">20dp</item>
+    </style>
+    <style name="Yolo.Corners.Max">
+        <item name="yoloCardRadius">36dp</item>
+        <item name="yoloThumbRadius">28dp</item>
+    </style>
+
+    <style name="Yolo.Density" parent="" />
+    <style name="Yolo.Density.Compact">
+        <item name="yoloGap">2dp</item>
+        <item name="yoloPadding">8dp</item>
+    </style>
+    <style name="Yolo.Density.Normal">
+        <item name="yoloGap">4dp</item>
+        <item name="yoloPadding">10dp</item>
+    </style>
+    <style name="Yolo.Density.Roomy">
+        <item name="yoloGap">7dp</item>
+        <item name="yoloPadding">14dp</item>
+    </style>
+
+    <style name="Yolo" parent="" />
+    <style name="Yolo.NoCards">
+        <item name="yoloCardColor">@android:color/transparent</item>
+    </style>
+
+    <style name="YoloSearchView" parent="Widget.Material3.SearchView.Toolbar.ActionBar.Yolo" />
+    <style name="Widget.Material3.SearchView.Toolbar.ActionBar.Yolo" parent="Widget.AppCompat.SearchView">
+        <item name="android:background">@drawable/yolo_pill</item>
+        <item name="queryBackground">@android:color/transparent</item>
+        <item name="submitBackground">@android:color/transparent</item>
+    </style>
+
+    <!-- Large text of the top bar -->
+    <style name="YoloToolbarTitle" parent="TextAppearance.Material3.HeadlineSmall">
+        <item name="android:textStyle">bold</item>
+        <item name="android:textSize">24sp</item>
+    </style>
+
+</resources>

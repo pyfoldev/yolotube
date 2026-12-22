@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <PreferenceCategory app:title="@string/yolo_protection">
+
+        <SwitchPreferenceCompat
+            android:icon="@drawable/ic_eye_crossed_out"
+            app:defaultValue="false"
+            app:key="yolo_incognito"
+            app:summary="@string/yolo_incognito_summary"
+            app:title="@string/yolo_incognito" />
+
+        <SwitchPreferenceCompat
+            android:icon="@drawable/ic_locked"
+            app:defaultValue="false"
+            app:key="yolo_app_lock"
+            app:summary="@string/yolo_app_lock_summary"
+            app:title="@string/yolo_app_lock" />
+
+        <SwitchPreferenceCompat
+            android:icon="@drawable/ic_device"
+            app:defaultValue="false"
+            app:key="yolo_screen_guard"
+            app:summary="@string/yolo_screen_guard_summary"
+            app:title="@string/yolo_screen_guard" />
+
+        <SwitchPreferenceCompat
+            android:icon="@drawable/ic_share"
+            app:defaultValue="true"
+            app:key="yolo_clean_links"
+            app:summary="@string/yolo_clean_links_summary"
+            app:title="@string/yolo_clean_links" />
+
+    </PreferenceCategory>
+
+    <PreferenceCategory app:title="@string/yolo_network">
+
+        <ListPreference
+            android:icon="@drawable/ic_server"
+            app:defaultValue="off"
+            app:key="yolo_proxy_mode"
+            app:title="@string/yolo_proxy"
+            app:entries="@array/yoloProxy"
+            app:entryValues="@array/yoloProxyValues"
+            app:useSimpleSummaryProvider="true" />
+
+        <EditTextPreference
+            android:icon="@drawable/ic_region"
+            app:defaultValue="127.0.0.1"
+            app:key="yolo_proxy_host"
+            app:title="@string/yolo_proxy_host"
+            app:useSimpleSummaryProvider="true" />
+
+        <EditTextPreference
+            android:icon="@drawable/ic_open"
+            app:defaultValue="1080"
+            app:key="yolo_proxy_port"
+            app:title="@string/yolo_proxy_port"
+            app:useSimpleSummaryProvider="true" />
+
+        <ListPreference
+            android:icon="@drawable/ic_signal"
+            app:defaultValue="off"
+            app:key="yolo_doh"
+            app:title="@string/yolo_doh"
+            app:entries="@array/yoloDoh"
+            app:entryValues="@array/yoloDohValues"
+            app:useSimpleSummaryProvider="true" />
+
+    </PreferenceCategory>
+
+    <PreferenceCategory app:title="@string/history">
+
+        <Preference
+            android:icon="@drawable/ic_delete"
+            app:key="yolo_wipe"
+            app:summary="@string/yolo_wipe_summary"
+            app:title="@string/yolo_wipe" />
+
+    </PreferenceCategory>
+
+</PreferenceScreen>
